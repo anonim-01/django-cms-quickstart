@@ -22,7 +22,7 @@ cssselect2==0.7.0
     # via svglib
 dj-database-url==2.1.0
     # via -r requirements.in
-django==4.2.8
+django==4.2.26
     # via
     #   -r requirements.in
     #   dj-database-url
@@ -60,7 +60,7 @@ django-cms==4.1.0
     #   djangocms-versioning
 django-entangled==0.5.4
     # via djangocms-frontend
-django-filer==3.1.1
+django-filer==3.3.0
     # via
     #   -r requirements.in
     #   djangocms-frontend
@@ -74,7 +74,7 @@ django-polymorphic==3.1.0
     # via django-filer
 django-sekizai==4.1.0
     # via django-cms
-django-select2==8.1.2
+django-select2==8.4.1
     # via djangocms-frontend
 django-storage-url==0.12.0
     # via -r requirements.in
@@ -88,7 +88,7 @@ djangocms-admin-style==3.2.6
     #   django-cms
 djangocms-alias==2.0.0
     # via -r requirements.in
-djangocms-attributes-field==3.0.0
+djangocms-attributes-field==4.0.0
     # via djangocms-frontend
 djangocms-frontend==1.2.2
     # via -r requirements.in
@@ -120,7 +120,7 @@ packaging==23.2
     #   build
     #   django-cms
     #   djangocms-text-ckeditor
-pillow==10.1.0
+pillow==10.3.0
     # via
     #   djangocms-text-ckeditor
     #   easy-thumbnails
@@ -145,7 +145,7 @@ six==1.16.0
     #   html5lib
     #   orderedmultidict
     #   python-dateutil
-sqlparse==0.4.4
+sqlparse==0.5.0
     # via django
 svglib==1.5.1
     # via easy-thumbnails
